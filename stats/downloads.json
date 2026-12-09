@@ -1,13 +1,13 @@
 {
-  "total": 45,
+  "total": 47,
   "versions": [
     {
       "version": "v1.4.1",
-      "downloads": 43
+      "downloads": 44
     },
     {
       "version": "v1.4.0",
-      "downloads": 2
+      "downloads": 3
     }
   ]
 }
